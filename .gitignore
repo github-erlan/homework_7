@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.so
+
+# virtualenv
+.venv/
+env/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+
+# SQLite DB
+library.db
+
+# Editor
+.vscode/
+.idea/
